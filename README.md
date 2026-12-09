@@ -310,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0785-is-graph-bipartite) |
 | [0951-flip-equivalent-binary-trees](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0951-flip-equivalent-binary-trees) |
 ## Binary Tree
 |  |
@@ -348,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0785-is-graph-bipartite) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0994-rotting-oranges) |
 ## Binary Lifting
@@ -376,8 +378,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0785-is-graph-bipartite) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0785-is-graph-bipartite) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
