@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0009-palindrome-number) |
 | [0326-power-of-three](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0326-power-of-three) |
+| [0507-perfect-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0509-fibonacci-number) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 ## Ternary Search
