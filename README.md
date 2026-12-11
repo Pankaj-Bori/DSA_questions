@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0485-max-consecutive-ones](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0485-max-consecutive-ones) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0229-majority-element-ii](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0387-first-unique-character-in-a-string) |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0621-task-scheduler](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0621-task-scheduler) |
@@ -172,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0268-missing-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2351-first-letter-to-appear-twice) |
 ## Greedy
 |  |
@@ -187,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0704-binary-search](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0704-binary-search) |
@@ -213,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0009-palindrome-number) |
+| [0268-missing-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0509-fibonacci-number) |
