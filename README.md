@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0130-surrounded-regions](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0130-surrounded-regions) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0189-rotate-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0229-majority-element-ii) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0061-rotate-list](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0061-rotate-list) |
+| [0189-rotate-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0344-reverse-string) |
 | [0986-interval-list-intersections](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0986-interval-list-intersections) |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0507-perfect-number) |
