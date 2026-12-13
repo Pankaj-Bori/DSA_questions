@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1189-maximum-number-of-balloons) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1844-replace-all-digits-with-characters](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1844-replace-all-digits-with-characters) |
 | [2351-first-letter-to-appear-twice](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2351-first-letter-to-appear-twice) |
 ## Stack
 |  |
