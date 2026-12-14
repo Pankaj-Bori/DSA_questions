@@ -1,61 +1,44 @@
 class Solution {
 public:
-    bool valid(vector<vector<int>>&grid,int n,int m,int i,int j){
+    int x[4]={-1,1,0,0};
+    int y[4]={0,0,-1,1};
+    bool valid(vector<vector<int>>&grid,int i,int j,int n,int m){
         if(i<0 || i>=n || j<0 || j>=m){
             return false;
         }
         return true;
     }
-    bool bfs(vector<vector<int>>&grid,int n,int m,int money){
-        int x[4]={-1,1,0,0};
-        int y[4]={0,0,-1,1};
-        queue<pair<int,int>>q;
-        vector<vector<int>>vist(n,vector<int>(m,0));
-        // for(int i=0;i<n;i++){
-        //     vector<int>t(m,0);
-        //     vist[i]=t;
-        // }
-        q.push({0,0});
-        vist[0][0]=1;
-        while(!q.empty()){
-            pair<int,int>p=q.front();
-            q.pop();
-            int row=p.first;
-            int col=p.second;
-            if(row==n-1 && col==m-1){
-                return true;
+    int swimInWater(vector<vector<int>>& grid) {
+        int n=grid.size();
+        int m=grid[0].size();
+        vector<vector<int>>mon(n,vector<int>(m,1e8));
+        priority_queue<pair<int,pair<int,int>>,vector<pair<int,pair<int,int>>>,greater<pair<int,pair<int,int>>>>pq;
+        pq.push({grid[0][0],{0,0}});
+        mon[0][0]=grid[0][0];
+        while(!pq.empty()){
+            pair<int,pair<int,int>>p=pq.top();
+            pq.pop();
+            int money=p.first;
+            int row=p.second.first;
+            int col=p.second.second;
+            if(money>mon[row][col]){
+                continue;
             }
             for(int k=0;k<4;k++){
                 int r=row+x[k];
                 int c=col+y[k];
-                if(valid(grid,n,m,r,c) && vist[r][c]==0 && grid[r][c]<=money){
-                    q.push({r,c});
-                    vist[r][c]=1;
+                if(!valid(grid,r,c,n,m)){
+                    continue;
+                }
+                int newmoney=max(money,grid[r][c]);
+                if(newmoney<mon[r][c]){
+                    mon[r][c]=newmoney;
+                    pq.push({newmoney,{r,c}});
                 }
             }
         }
-        return false;
-    }
-    int swimInWater(vector<vector<int>>& grid) {
-        int n=grid.size();
-        int m=grid[0].size();
-        int low=grid[0][0];
-        int high=grid[0][0];
-        for(int i=0;i<n;i++){
-            for(int j=0;j<m;j++){
-                high=max(high,grid[i][j]);
-            }
-        }
-        int res=0;
-        while(low<=high){
-            int gues=low+(high-low)/2;
-            if(bfs(grid,n,m,gues)){
-                res=gues;
-                high=gues-1;
-            }else{
-                low=gues+1;
-            }
-        }
-        return res;
+        return mon[n-1][m-1];
+
+        
     }
 };
