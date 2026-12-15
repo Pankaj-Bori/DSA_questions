@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0022-generate-parentheses) |
 | [0509-fibonacci-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0509-fibonacci-number) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0767-reorganize-string) |
 | [0778-swim-in-rising-water](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0778-swim-in-rising-water) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1631-path-with-minimum-effort) |
 ## Quickselect
 |  |
@@ -344,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0951-flip-equivalent-binary-trees](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0951-flip-equivalent-binary-trees) |
 | [1631-path-with-minimum-effort](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
@@ -387,6 +390,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1631-path-with-minimum-effort) |
@@ -426,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -450,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
