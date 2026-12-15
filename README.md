@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0127-word-ladder) |
 | [0229-majority-element-ii](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0347-top-k-frequent-elements) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0022-generate-parentheses) |
+| [0127-word-ladder](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0127-word-ladder) |
 | [0344-reverse-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0387-first-unique-character-in-a-string) |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0547-number-of-provinces) |
@@ -466,4 +469,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0778-swim-in-rising-water) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
