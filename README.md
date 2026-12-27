@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0198-house-robber) |
 | [0416-partition-equal-subset-sum](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0416-partition-equal-subset-sum) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0268-missing-number) |
@@ -503,4 +505,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1143-longest-common-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
