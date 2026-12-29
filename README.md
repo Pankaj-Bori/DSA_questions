@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1992-find-all-groups-of-farmland) |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Dynamic Programming
 |  |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0767-reorganize-string) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1189-maximum-number-of-balloons) |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2351-first-letter-to-appear-twice](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2351-first-letter-to-appear-twice) |
 ## Sorting
 |  |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0767-reorganize-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1189-maximum-number-of-balloons) |
+| [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2351-first-letter-to-appear-twice](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2351-first-letter-to-appear-twice) |
 ## Bit Manipulation
 |  |
