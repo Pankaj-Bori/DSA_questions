@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0767-reorganize-string) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Pankaj-Bori/DSA_questions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2351-first-letter-to-appear-twice) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1143-longest-common-subsequence) |
 | [1189-maximum-number-of-balloons](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1189-maximum-number-of-balloons) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Pankaj-Bori/DSA_questions/tree/master/1844-replace-all-digits-with-characters) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/Pankaj-Bori/DSA_questions/tree/master/2351-first-letter-to-appear-twice) |
